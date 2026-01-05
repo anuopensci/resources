@@ -1,0 +1,27 @@
+---
+title: "Resources"
+date: today
+format:
+  html: 
+    toc: true
+---
+
+::: aside
+
+![](images/ANU_Secondary_Horizontal_GoldBlack.png)
+
+:::
+
+## Statistical Support Network
+
+- For ANU staff and students, online courses and consultation can be requested [here](https://services.anu.edu.au/business-units/statistical-support-network)
+- SSN Sharepont site [here](https://anu365.sharepoint.com/sites/StatSupportoNline?xsdata=MDV8MDF8fGZlYTVkOTA1YWFiNjQ3MDljZTExMDhkYWQ3ZGY2YzYxfGUzN2Q3MjVjYWI1YzQ2MjQ5YWU1ZjA1MzNlNDg2NDM3fDB8MHw2MzgwNTk2NTE4MjIzNzQ0MTd8VW5rbm93bnxWR1ZoYlhOVFpXTjFjbWwwZVZObGNuWnBZMlY4ZXlKV0lqb2lNQzR3TGpBd01EQWlMQ0pRSWpvaVYybHVNeklpTENKQlRpSTZJazkwYUdWeUlpd2lWMVFpT2pFeGZRPT18MXxNVFkzTURNMk9ETTRNakEwTnpzeE5qY3dNelk0TXpneU1EUTNPekU1T2pBMk5qYzNOekUyTFRBMVl6UXRORFEyTkMxaVkyUXhMVEl3TnpZMU9EQTVORE16WlY4Mk5qaGtZemxqTWkwd09URmtMVFF5T1dJdFlqVTJaQzFrTjJVME5HUXdPVFJtWW1WQWRXNXhMbWRpYkM1emNHRmpaWE09fGE1Y2UwZjk2OGFkYzQ0N2FjZTExMDhkYWQ3ZGY2YzYxfGFjY2EyMGViYjA2ZTQxM2Y5MTE4YWYyYWYyODAwNTVm&sdata=VUlmRWlTdUVTREQvRWhGUHpsOVN5UUdQY0M1MVRUM3p6T29zTGRkdDRTST0%3D&ovuser=e37d725c-ab5c-4624-9ae5-f0533e486437%2Cu5687886%40anu.edu.au&OR=Teams-HL&CT=1670368408667&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiIyNy8yMjExMzAwNDEwMCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
+
+## Workshop Materials
+
+- [Introduction to R programming](https://anu-bdsi.github.io/workshop-intro-R/)
+- [Data Wrangling with R](https://anu-bdsi.github.io/workshop-data-wrangling-R1/)
+- [Data Visualisation with R](https://anu-bdsi.github.io/workshop-data-vis-R1/)
+- [Reproducible Research with Quarto](https://anu-bdsi.github.io/workshop-intro-quarto/)
+- [Design and Analysis of Experiments](https://anu-bdsi.github.io/workshop-experimental-design/)
+- [Generalised Linear Models](https://anu-bdsi.github.io/workshop-GLM/)
